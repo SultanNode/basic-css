@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nav bar</title>
+    <style>
+        body{
+            background-color: black;
+            color: aliceblue;
+        }
+        .nav-content{
+         margin-bottom: 40px;
+        }
+        h1{
+        margin-bottom: 10px;
+        }
+        .nav1{
+            background-color: aliceblue;
+            list-style: none;
+          padding: 20px;
+            
+        }
+         .nav1 ul{
+            display: flex;
+            justify-content: space-around;
+
+        }
+        .nav1 li{
+            display: inline;
+        }
+        .nav1 a{
+            text-decoration: none;
+            
+            color: rgb(2, 29, 10);
+            margin: 30px;
+            padding: 4px;
+            position: relative;
+
+        }
+        .nav1 a::after{
+            content: "";
+            position: absolute;
+            height: 2px;
+            width: 100%;
+           bottom: 0;
+           left: 0;
+           background-color: rgb(35, 205, 100);
+           transform: scaleX(0);
+           transition: transform 0.3s ease-in-out;
+
+        }
+        .nav1 a:hover::after{
+            transform: scaleX(1);
+        }
+        .nav1 .login-bt{
+background-color: rgb(6, 59, 135);
+color: white;
+border: none;
+padding: 5px 15px;
+border-radius: 5px;
+cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav-content">
+        <h1>Variation 1: Horizontal with underline affect</h1>
+      <nav class="nav1">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Product</a></li>
+            <li><button class="login-bt">login</button></li>
+        </ul>
+        </nav>
+        
+
+    </div>
+</body>
+</html>
