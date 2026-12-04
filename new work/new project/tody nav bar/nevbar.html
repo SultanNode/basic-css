@@ -6,7 +6,7 @@
     <title>nav bar</title>
     <style>
         body{
-            background-color: black;
+            background-color: rgb(17, 12, 12);
             color: aliceblue;
         }
         .nav-content{
@@ -39,13 +39,13 @@
 
         }
         .nav1 a::after{
-            content: "";
+            content: "hussain";
             position: absolute;
             height: 2px;
             width: 100%;
            bottom: 0;
            left: 0;
-           background-color: rgb(35, 205, 100);
+           background-color: rgb(26, 69, 168);
            transform: scaleX(0);
            transition: transform 0.3s ease-in-out;
 
@@ -60,7 +60,85 @@ border: none;
 padding: 5px 15px;
 border-radius: 5px;
 cursor: pointer;
+.Nav1 .login-bt:hover{
+    background-color: #1f2664;
+}        
+}
+
+        .nav2{
+            background-color: #3643c3;
+            width: 200px;
+            padding: 20px;
+
         }
+        .nav2 ul{
+         list-style-type: none;
+      
+          color: aliceblue;
+          display: block;
+          padding: 10px;
+          width: 100%;
+        }
+        .nav2 li {
+   margin-bottom: 12px;
+        }
+        .nav2 a{
+            text-decoration: none;
+            color: aliceblue;
+            display: block;
+            
+        }
+        .nav2 a:hover{
+            background-color: rgb(24, 71, 24);
+
+        }
+        .nav2 .login-bt{
+            background-color: #1f2664;
+            border: none;
+            width: 100%;
+            padding: 4px;
+            cursor: pointer;
+
+        }
+                .nav2 .login-bt:hover{
+                    background-color: #0e1341;
+                    border: 2px solid blue;
+                }
+                .nav3{
+                    background-color: #45a2bb;
+                    padding: 10px;
+                }
+                .nav3 ul{
+                    list-style-type: none;
+                    padding: 0;
+                    margin: 0;
+                    display: flex;
+                    justify-content: space-around;
+                    align-items: center;
+
+                }
+                .nav3 a{
+                    text-decoration: none;
+                    color: #fff;
+                    padding: 10px;
+                    display: block;
+                }
+                .nav3 .dropdown-content{
+                    display: none;
+                }
+                .nav3 .dropdown:hover .dropdown-content{
+display: block;
+position: absolute;
+background-color: #3e3e3e;
+min-width: 14px;
+                }
+                .nav3:hover{
+                    background-color: maroon;
+                }
+                ul:hover{
+ background-color: #0e1341;
+                }
+
 
     </style>
 </head>
@@ -77,6 +155,40 @@ cursor: pointer;
         </nav>
         
 
+</div>
+     <div class="nav-content">
+        <h1>Variation 1: Horizontal with hover</h1>
+      <nav class="nav2">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Product</a></li>
+            <li><button class="login-bt">login</button></li>
+        </ul>
+        </nav>
+        
+
     </div>
-</body>
+    
+</div>
+     <div class="nav-content">
+        <h1>Variation 1: Horizontal with dropdown</h1>
+      <nav class="nav3">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li class="dropdown"><a href="#">About</a>
+            <div class="dropdown-content">
+                <a href="#">our story</a>
+                <a href="#">team</a>
+                <a href="#">contact</a>
+            </div>
+            </li>
+            <li><a href="#">Product</a></li>
+            <li><button class="login-bt">login</button></li>
+        </ul>
+        </nav>
+        
+
+    </div>
+</body>    
 </html>
